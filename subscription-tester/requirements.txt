@@ -1,4 +1,4 @@
-httpx==0.28.1
+httpx==0.29.0
 ruamel.yaml==0.19.1
 python-dotenv==1.2.4
 platformdirs==4.12.2
